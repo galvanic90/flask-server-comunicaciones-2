@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Register — Anime & Profile</title>
+
+  <!-- Bootstrap -->
+  <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous"/>
+
+  <style>
+    body {
+      background: #f7f7f7; /* fondo claro */
+      font-size: 18px; /* letra más grande */
+      padding: 40px 0;
+    }
+
+    .form-container {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 30px;
+      max-width: 700px;
+      margin: auto;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-weight: 600;
+    }
+
+    .tag-box {
+      border: 1px solid #ccc;
+      padding: 10px;
+      border-radius: 6px;
+      background: #fafafa;
+      min-height: 45px;
+    }
+
+    .help-text {
+      color: #777;
+      font-size: 15px;
+      margin-top: 5px;
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="form-container">
+    <h2>Anime survey</h2>
+
+    <form action="/submit" method="POST">
+
+      <div class="form-group">
+        <label for="fullname">Full name</label>
+        <input id="fullname" name="fullname" type="text" class="form-control" placeholder="e.g. Jane Doe" required>
+      </div>
+
+      <div class="form-group">
+        <label for="age">Age</label>
+        <input id="age" name="age" type="number" class="form-control" placeholder="25" min="0" max="120" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" class="form-control" placeholder="you@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="anime">Anime preferences</label>
+        <input id="anime" name="anime" type="text" class="form-control" placeholder="Type your favorite anime" />
+        <p class="help-text">You can write multiple preferences separated by commas.</p>
+      </div>
+
+      <button class="btn btn-primary btn-block" type="submit">Send</button>
+
+    </form>
+  </div>
+</div>
+
+</body>
+</html>
